@@ -1,6 +1,6 @@
 ---
 name: sigmaos-emacs-3d-inspiration-theme-directory-maintenance
-description: Maintain SigmaOS-emacs-3d-inspiration-theme-directory (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-emacs-3d-inspiration-theme-directory (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-emacs-3d-inspiration-theme-directory Maintenance & Parity Skill
