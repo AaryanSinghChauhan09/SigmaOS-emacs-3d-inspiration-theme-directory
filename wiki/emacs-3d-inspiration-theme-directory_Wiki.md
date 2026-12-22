@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-inspiration-theme-directory Component Wiki
 
-Emacs 3D inspiration theme directory
+Emacs 3D inspiration theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
