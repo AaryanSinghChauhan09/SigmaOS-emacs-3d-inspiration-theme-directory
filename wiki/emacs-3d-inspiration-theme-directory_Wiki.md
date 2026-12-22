@@ -4,7 +4,7 @@ Emacs 3D inspiration theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-inspiration-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
