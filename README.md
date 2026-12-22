@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-inspiration-theme-directory
 
-- **Description:** Emacs 3D inspiration theme directory — SigmaOS component
+- **Description:** Emacs 3D inspiration theme directory — asset-registry scaffold; theme content implementation pending
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~336 non-empty LOC
 - **Tests:** `tests/` present
